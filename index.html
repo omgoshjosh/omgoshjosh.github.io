@@ -1,13 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="google-site-verification" content="KgKOBjCq5_z1nvto28h6ek438P3xRZ0jm5SqhYhv4kY" />
-    <title>Welcome</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
-  </head>
-  <body>
-    <!-- page content -->
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="KgKOBjCq5_z1nvto28h6ek438P3xRZ0jm5SqhYhv4kY" />
+<title>Josh Castaneda · Software Engineer</title>
+<meta name="description" content="Josh Castaneda, senior software engineer. Projects built by directing AI agents.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#121413);--ink:light-dark(#1b1e1c,#e6e9e7);--mute:light-dark(#5b625e,#9aa39e);--line:light-dark(#e2e5e2,#2a2f2c);--card:light-dark(#fff,#191c1a);--accent:light-dark(#1f5f8b,#7fb6e0);--chip:light-dark(#eef3f7,#1d2a33)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 20px 80px}
+a{color:var(--accent)}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.lede{color:var(--mute);margin:0 0 8px;font-size:18px}
+.links{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 0;font-size:15px}
+h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:56px 0 14px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 26px;margin:0 0 20px}
+.project h3{font-size:24px;margin:0 0 4px}
+.tagline{color:var(--mute);margin:0 0 18px}
+.project h4{font-size:15px;margin:26px 0 8px}
+.project p{margin:0 0 10px}
+.project ul,.project ol{margin:0 0 10px;padding-left:22px}
+.project li{margin:5px 0}
+.status{display:grid;gap:6px;margin:0 0 6px;padding:0;list-style:none}
+.status li{margin:0}
+.pill{display:inline-block;min-width:64px;font-size:12px;font-weight:600;text-align:center;border-radius:99px;padding:1px 8px;margin-right:8px;background:var(--chip);color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:6px 0 4px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.stat b{display:block;font-size:22px;line-height:1.2}
+.stat span{color:var(--mute);font-size:13px}
+.diagram{border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.chips span{font-size:13px;background:var(--chip);border-radius:6px;padding:2px 8px}
+.note{color:var(--mute);font-size:14px}
+footer{margin-top:56px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Josh Castaneda</h1>
+  <p class="lede">Senior software engineer. Nine years building commercial real estate software at Dealpath, from early engineer to owning systems end to end.</p>
+  <p class="lede">Lately I build products by directing teams of AI agents: I set the goals, constraints and quality gates, and the agents draft, code, test and review.</p>
+  <div class="links">
+    <a href="https://github.com/omgoshjosh">GitHub</a>
+  </div>
+</header>
+
+<h2>Projects</h2>
+
+<article class="project" id="benjaminz">
+  <h3>Benjaminz</h3>
+  <p class="tagline">A single-user trading support system: it collects market news, labels it, watches prices and enforces risk limits in code on a real brokerage account.</p>
+
+  <ul class="status">
+    <li><span class="pill">Live</span>News and price watchers, a status page, and an execution server that sizes orders and enforces limits. Agents no longer place trades.</li>
+    <li><span class="pill">Testing</span>An autotrader for trades the owner approves by phone, tested against a simulated broker. Not yet released.</li>
+  </ul>
+
+  <h4>Scale</h4>
+  <div class="stats">
+    <div class="stat"><b>43.9k</b><span>lines of Python</span></div>
+    <div class="stat"><b>2,287</b><span>automated tests</span></div>
+    <div class="stat"><b>203</b><span>merged PRs since Aug 2026</span></div>
+    <div class="stat"><b>15</b><span>long-running processes</span></div>
+  </div>
+  <p class="note">Plus 24.6k lines of tests, 12 packages and 92 scripts. Counted from main on Dec 10, 2026.</p>
+
+  <h4>Architecture</h4>
+  <div class="diagram"><pre class="mermaid">
+flowchart LR
+  F[SEC filings, newswires, news sites] --> P[Pollers]
+  P --> L[Labelers]
+  L <--> J[LLM API]
+  M[Market data] --> W[Price watchers]
+  L --> A[(Append-only logs and JSON)]
+  W --> A
+  A --> D[Status page]
+  A --> G[Desk agent]
+  G -. assessments .-> A
+  E[Execution server: limits, exits] <--> B[Brokerage API]
+  E --> A
+  </pre></div>
+  <p>Pollers collect headlines, labelers decide whether each one is new and relevant, and watchers add price alerts for an agent to assess. A separate execution server sizes and limits orders, then tracks fills and exits. Everything runs on one Mac mini; the status page sits on a private network.</p>
+
+  <h4>Stack</h4>
+  <div class="chips"><span>Python 3.11</span><span>Pydantic</span><span>pytest</span><span>Ruff</span><span>strict mypy</span><span>GitHub Actions</span><span>Tailscale</span><span>SQLite</span><span>WebAuthn passkeys</span></div>
+
+  <h4>How it was built</h4>
+  <ul>
+    <li><b>Agent roles.</b> Separate long-running sessions: Desk watches and assesses, Research tests ideas and builds tools, Macro tracks events, and Algo works on order code. They hand off through messages, pull requests and files.</li>
+    <li><b>Quality gates.</b> Every change must pass CI. Studies write down their pass rule before seeing results. Order code also needs review from the Desk agent.</li>
+    <li><b>My part.</b> Goals, risk limits, what may go live, and which features to stop. Agents did most design drafts, code, tests, reviews and routine merges.</li>
+  </ul>
+
+  <h4>Hard problems</h4>
+  <ol>
+    <li><b>Unknown order results.</b> A lost reply doesn't mean a failed order. Each order carries a unique ID; the server reconciles against the broker's records and blocks that symbol until it's sure.</li>
+    <li><b>Selling the same shares twice.</b> Agent review caught that a filled but not-yet-visible sale could be repeated. The fix resends the same order ID and never sells more than the last confirmed position.</li>
+    <li><b>Keeping approval human.</b> Agents share the owner's computer, so a click doesn't prove consent. The approval design requires a passkey signature over every order field, from a separate account or machine.</li>
+  </ol>
+
+  <h4>Safety</h4>
+  <p>A halt file blocks new entries while exits keep running. Limits cap risk per trade, total open risk, and daily and weekly losses. Keys live only in environment variables.</p>
+
+  <h4>At 10x scale</h4>
+  <p>Replace shared files with a database and an event queue, run execution on its own host away from the agents, add outside monitoring so a dead machine gets noticed, and version every service's releases.</p>
+
+  <p class="note">The repository is private. Happy to walk through the design in an interview.</p>
+</article>
+
+<!-- Yondi goes here once its brief is ready -->
+
+<footer>© 2026 Josh Castaneda</footer>
+</main>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+mermaid.initialize({ startOnLoad: true, theme: dark ? "dark" : "neutral", securityLevel: "strict" });
+</script>
+</body>
 </html>
