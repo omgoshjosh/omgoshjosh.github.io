@@ -51,6 +51,68 @@ footer{margin-top:56px;color:var(--mute);font-size:14px}
 
 <h2>Projects</h2>
 
+<article class="project" id="yondi">
+  <h3>Yondi</h3>
+  <p class="tagline">A yoga marketplace for independent teachers and students. Teachers publish live online and in-person classes; students find classes, reserve seats and manage bookings. <a href="https://yondiapp.com/">yondiapp.com</a></p>
+
+  <ul class="status">
+    <li><span class="pill">Staging</span>Full product running end to end on staging, with iOS builds in TestFlight.</li>
+    <li><span class="pill">Next</span>Production backend and public App Store and Google Play release.</li>
+  </ul>
+
+  <h4>Scale</h4>
+  <div class="stats">
+    <div class="stat"><b>187k</b><span>lines of app and server code</span></div>
+    <div class="stat"><b>12,043</b><span>test cases</span></div>
+    <div class="stat"><b>1,203</b><span>merged PRs</span></div>
+    <div class="stat"><b>153</b><span>server functions</span></div>
+  </div>
+  <p class="note">94k lines in the Flutter app and 93k on the server, hand-written, excluding generated files. Counted Dec 10, 2026.</p>
+
+  <h4>Architecture</h4>
+  <div class="diagram"><pre class="mermaid">
+flowchart LR
+  A[Flutter mobile] -->|sign-in| U[Firebase Auth]
+  H[Firebase Hosting] -->|serves| W[Flutter web admin]
+  H -->|page routes| F[Cloud Functions]
+  W -->|sign-in| U
+  W -->|admin actions| F
+  A -->|booking and checkout| F
+  A -->|reads| D[(Firestore)]
+  A -->|uploads| B[Firebase Storage]
+  F <-->|data and events| D
+  F <-->|payments and webhooks| P[Stripe]
+  A -->|subscriptions| C[RevenueCat]
+  C -->|webhooks| F
+  F --> M[Push notifications]
+  F --> R[Email]
+  F --> S[Sentry]
+  </pre></div>
+  <p>The mobile app and web admin console sign in with Firebase Auth and read from Firestore under access rules. Booking, checkout and admin actions go through Cloud Functions, which also run on database events and schedules. Stripe Checkout and Connect handle class payments and teacher payouts; RevenueCat handles teacher subscriptions, with webhooks keeping server state in sync.</p>
+
+  <h4>Stack</h4>
+  <div class="chips"><span>Dart / Flutter</span><span>Swift</span><span>Kotlin</span><span>TypeScript</span><span>Node.js</span><span>Firebase</span><span>Firestore</span><span>Stripe Connect</span><span>RevenueCat</span><span>Sentry</span><span>GitHub Actions</span></div>
+
+  <h4>How it was built</h4>
+  <ul>
+    <li><b>An agent org chart.</b> A chief-of-staff agent turns my decisions into priorities for an engineering-lead agent, which assigns work to implementation agents through written handoffs. Each agent works in its own git worktree.</li>
+    <li><b>Quality gates.</b> Every change needs green CI and an independent review by a different model on the exact revision being merged. Payment and security changes get an extra review. Staging only advances to an approved main revision.</li>
+    <li><b>My part.</b> Launch scope, payment policy and release rules. Production deploys, live payments and store submissions stay with me.</li>
+  </ul>
+
+  <h4>Hard problems</h4>
+  <ol>
+    <li><b>Seat contention.</b> A Firestore transaction checks capacity and writes the booking, seat claim and counter together. A retry from the same student for the same slot returns the existing booking instead of a second seat.</li>
+    <li><b>Delayed charges.</b> For classes with a cancellation cutoff, the card is saved, authorized at the deadline and captured after class. Durable charge records and idempotent Stripe requests let workers retry without double-charging.</li>
+    <li><b>Account deletion.</b> Cleanup is checkpointed across Auth, Firestore, Storage and payment providers. A scheduled worker resumes interrupted deletions, while records needed for outstanding payments are kept.</li>
+  </ol>
+
+  <h4>At 10x scale</h4>
+  <p>Paginate class discovery over an indexed public schedule so growth doesn't crowd results out of fixed scan limits. Track the age of due charges and move charging to a rate-limited queue if scheduled batches fall behind. Load-test popular slots for contention on the shared seat counter before changing how seats are allocated.</p>
+
+  <p class="note">The repository is private. Happy to walk through the design in an interview.</p>
+</article>
+
 <article class="project" id="benjaminz">
   <h3>Benjaminz</h3>
   <p class="tagline">A single-user trading support system: it collects market news, labels it, watches prices and enforces risk limits in code on a real brokerage account.</p>
@@ -112,7 +174,7 @@ flowchart LR
   <p class="note">The repository is private. Happy to walk through the design in an interview.</p>
 </article>
 
-<!-- Yondi goes here once its brief is ready -->
+
 
 <footer>© 2026 Josh Castaneda</footer>
 </main>
