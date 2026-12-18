@@ -4,184 +4,233 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="KgKOBjCq5_z1nvto28h6ek438P3xRZ0jm5SqhYhv4kY" />
-<title>Josh Castaneda · Software Engineer</title>
-<meta name="description" content="Josh Castaneda, senior software engineer. Projects built by directing AI agents.">
+<title>Josh Castañeda · Software Engineer, Los Angeles</title>
+<meta name="description" content="Josh Castañeda is a software engineer in the Los Angeles area with 15 years in B2B software, nine of them at Dealpath. Data pipelines, new platforms, application performance.">
+<link rel="canonical" href="https://omgoshjosh.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Josh Castañeda · Software Engineer">
+<meta property="og:description" content="15 years in B2B software, nine at Dealpath. Data pipelines, new platforms, application performance.">
+<meta property="og:url" content="https://omgoshjosh.github.io/">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#121413);--ink:light-dark(#1b1e1c,#e6e9e7);--mute:light-dark(#5b625e,#9aa39e);--line:light-dark(#e2e5e2,#2a2f2c);--card:light-dark(#fff,#191c1a);--accent:light-dark(#1f5f8b,#7fb6e0);--chip:light-dark(#eef3f7,#1d2a33)}
+:root{
+  color-scheme:light dark;
+  --bg:#faf9f6;--ink:#1a1c1b;--mute:#565c58;--line:#dddbd4;--accent:#8a3212;--wash:#f1efe9;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#131514;--ink:#e8e9e6;--mute:#a3a9a4;--line:#2c302d;--accent:#eba37f;--wash:#1b1e1c}
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:760px;margin:0 auto;padding:56px 20px 80px}
-a{color:var(--accent)}
-h1{font-size:34px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
-.lede{color:var(--mute);margin:0 0 8px;font-size:18px}
-.links{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 0;font-size:15px}
-h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:56px 0 14px}
-.project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 26px;margin:0 0 20px}
-.project h3{font-size:24px;margin:0 0 4px}
-.tagline{color:var(--mute);margin:0 0 18px}
-.project h4{font-size:15px;margin:26px 0 8px}
-.project p{margin:0 0 10px}
-.project ul,.project ol{margin:0 0 10px;padding-left:22px}
-.project li{margin:5px 0}
-.status{display:grid;gap:6px;margin:0 0 6px;padding:0;list-style:none}
-.status li{margin:0}
-.pill{display:inline-block;min-width:64px;font-size:12px;font-weight:600;text-align:center;border-radius:99px;padding:1px 8px;margin-right:8px;background:var(--chip);color:var(--accent)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:6px 0 4px}
-.stat{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
-.stat b{display:block;font-size:22px;line-height:1.2}
-.stat span{color:var(--mute);font-size:13px}
-.diagram{border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;background:var(--bg)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
-.chips span{font-size:13px;background:var(--chip);border-radius:6px;padding:2px 8px}
-.note{color:var(--mute);font-size:14px}
-footer{margin-top:56px;color:var(--mute);font-size:14px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans)}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:8px 12px}
+.skip:focus{left:8px;top:8px;z-index:2}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px 24px;flex-wrap:wrap;padding-top:28px;padding-bottom:18px;border-bottom:1px solid var(--line);font-size:15px}
+.top h1{font:600 17px/1.3 var(--sans);margin:0;letter-spacing:0}
+.top h1 span{font-weight:400;color:var(--mute)}
+.top ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.top a{color:var(--ink);text-decoration:none}
+.top a:hover{color:var(--accent);text-decoration:underline}
+
+.intro{padding-top:40px;padding-bottom:8px}
+.hello{font:400 clamp(26px,4vw,34px)/1.2 var(--serif);margin:0 0 18px}
+.statement{font:400 clamp(30px,5.4vw,50px)/1.12 var(--serif);letter-spacing:-.015em;margin:0 0 28px;max-width:19em;text-wrap:balance}
+.intro p{max-width:39em;margin:0 0 14px}
+.intro .seeking{color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:40px 0 0;padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:16px 16px 16px 0}
+.facts div+div{padding-left:16px;border-left:1px solid var(--line)}
+.facts dt{font:400 30px/1.1 var(--serif);font-variant-numeric:lining-nums}
+.facts dd{margin:4px 0 0;color:var(--mute);font-size:14px;line-height:1.4}
+
+section.wrap{padding-top:36px;padding-bottom:8px}
+h2{font:600 13px/1.3 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.sub{margin:0 0 8px;max-width:39em}
+
+.item{display:grid;grid-template-columns:150px 1fr;gap:8px 32px;padding:28px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0}
+.kicker{font-size:14px;color:var(--mute);padding-top:5px}
+.kicker b{display:block;color:var(--ink);font-weight:600}
+.item h3{font:400 24px/1.25 var(--serif);letter-spacing:-.005em;margin:0 0 8px;text-wrap:balance}
+.item p{margin:0 0 10px;max-width:37em}
+.item p:last-child{margin-bottom:0}
+.num{white-space:nowrap}
+
+.project h3{font-size:28px}
+.project h3 a{color:inherit}
+.label{display:inline-block;font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:3px;padding:1px 7px;margin:0 0 12px}
+.counts{font-size:15px;color:var(--mute)}
+.problems{margin:0 0 10px;padding-left:20px;max-width:37em}
+.problems li{margin:6px 0}
+.stack{font-size:15px;color:var(--mute)}
+.stack b{color:var(--ink);font-weight:600}
+
+.how{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin:22px 0 0;padding:0;list-style:none}
+.how li{border-top:2px solid var(--ink);padding-top:12px}
+.how b{display:block;margin-bottom:4px}
+
+.history{margin:18px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.history li{display:grid;grid-template-columns:150px 1fr;gap:4px 32px;padding:12px 0;border-bottom:1px solid var(--line)}
+.history .when{color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
+.history .what span{color:var(--mute)}
+
+.contact{background:var(--wash);margin-top:40px;padding:40px 0 48px}
+.contact h2{margin-bottom:14px}
+.contact .big{font:400 clamp(22px,4.4vw,34px)/1.2 var(--serif);margin:0 0 18px;overflow-wrap:anywhere}
+.contact ul{display:flex;gap:10px 28px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+footer{padding:20px 0 28px;color:var(--mute);font-size:14px;background:var(--wash)}
+footer .wrap{border-top:1px solid var(--line);padding-top:16px}
+
+@media (max-width:700px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .intro{padding-top:28px;padding-bottom:4px}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){padding-left:0;border-left:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--line)}
+  section.wrap{padding-top:28px}
+  .item,.history li{grid-template-columns:1fr}
+  .item{padding:24px 0}
+  .kicker{padding-top:0}
+  .kicker b{display:inline;margin-right:8px}
+  .item h3{font-size:22px}
+  .project h3{font-size:25px}
+  .how{grid-template-columns:1fr;gap:20px}
+  .contact{padding:44px 0 48px}
+}
+@media print{
+  body{font-size:11pt;background:#fff;color:#000}
+  .top ul,.skip{display:none}
+  .contact,footer{background:none}
+  .item,.how li{break-inside:avoid}
+}
+.platforms{list-style:none;margin:4px 0 0;padding:0}
+.platforms li{margin:2px 0}
+.history small{display:block;color:var(--mute);font-size:15px;margin-top:4px;max-width:37em}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;max-width:37em;margin:0 0 24px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mute)}
+.form .full{grid-column:1/-1}
+.form input,.form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+.form input:focus,.form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.form .row{display:flex;align-items:center;gap:16px}
+.form button{font:600 15px var(--sans);color:var(--bg);background:var(--ink);border:0;border-radius:6px;padding:10px 20px;cursor:pointer}
+.form button:disabled{opacity:.6}
+.form .status{font-size:14px;color:var(--mute)}
+.form .hp{position:absolute;left:-9999px}
+@media (max-width:600px){.form{grid-template-columns:1fr}.platforms li{display:inline;margin-right:12px}}
 </style>
 </head>
 <body>
-<main>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-  <h1>Josh Castaneda</h1>
-  <p class="lede">Senior software engineer. Nine years building commercial real estate software at Dealpath, from early engineer to owning systems end to end.</p>
-  <p class="lede">Lately I build products by directing teams of AI agents: I set the goals, constraints and quality gates, and the agents draft, code, test and review.</p>
-  <div class="links">
-    <a href="https://github.com/omgoshjosh">GitHub</a>
-  </div>
+<header class="wrap top">
+  <h1>Josh Castañeda <span>· Software Engineer</span></h1>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 </header>
 
-<h2>Projects</h2>
+<main id="main">
 
-<article class="project" id="yondi">
-  <h3>Yondi</h3>
-  <p class="tagline">A yoga marketplace for independent teachers and students. Teachers publish live online and in-person classes; students find classes, reserve seats and manage bookings. <a href="https://yondiapp.com/">yondiapp.com</a></p>
+<div class="wrap intro">
+  <p>LA-based software engineer, most recently building commercial real estate investment and asset management software.</p>
+  <p>Outside work, I build, play and experience all kinds of things in the real and digital worlds. Lately that includes products I build by directing AI agents: I set the goals and the checks, and the agents write most of the code.</p>
+  <p class="seeking">Open to Staff and Senior roles. Full history on <a href="https://www.linkedin.com/in/joshua-castaneda-33b7922a">LinkedIn</a>.</p>
+</div>
 
-  <ul class="status">
-    <li><span class="pill">Staging</span>Full product running end to end on staging, with iOS builds in TestFlight.</li>
-    <li><span class="pill">Next</span>Production backend and public App Store and Google Play release.</li>
+
+
+<section class="wrap" id="projects" aria-label="Projects">
+  <article class="item project">
+    <div class="kicker"><b>Yoga marketplace</b>
+      <ul class="platforms">
+        <li><a href="https://yondiapp.com/">Web</a></li>
+        <li>iOS</li>
+      </ul>
+    </div>
+    <div>
+      <h3><a href="https://yondiapp.com/">Yondi</a></h3>
+      <p>A marketplace for independent yoga teachers and their students, for classes online or in person.</p>
+      <ul class="problems">
+        <li><b>For teachers.</b> Publish classes, set prices and cancellation policies, and get paid out directly.</li>
+        <li><b>For students.</b> Find classes, reserve a spot and manage bookings in one place.</li>
+        <li><b>Under the hood.</b> Marketplace payments and payouts, idempotent booking and checkout, and delayed charges that capture at the cancellation deadline.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="item project">
+    <p class="kicker"><b>Trading system</b>Personal use</p>
+    <div>
+      <h3>Benjaminz</h3>
+      <p>A trading system for my own account. Pollers pull in SEC filings and newswires, LLM labelers flag what's new and relevant, and price watchers raise alerts. AI agents assess the signals and place trades through an execution server that enforces risk limits in code.</p>
+      <ul class="problems">
+        <li><b>Idempotent execution.</b> Every order carries a client order ID, and the server reconciles against the broker's records before it retries.</li>
+        <li><b>Risk controls.</b> Per-trade, open-risk and daily and weekly loss limits, plus a kill switch that stops new entries while exits keep running.</li>
+        <li><b>Multi-agent workflow.</b> Separate agents for research, trading and code review hand off through pull requests, behind CI gates.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="wrap" id="experience" aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience</h2>
+  <ul class="history">
+    <li><span class="when">2017 – 2026</span><span class="what"><b>Dealpath</b> <span>· Senior Software Engineer II, real estate investment and asset management software.</span></span></li>
+    <li><span class="when">2014 – 2017</span><span class="what"><b>Riverbed Technology</b> <span>· Member of Technical Staff, SD-WAN management.</span></span></li>
+    <li><span class="when">2012 – 2013</span><span class="what"><b>Glimmerglass Networks</b> <span>· Junior Software Engineer, optical switching systems.</span></span></li>
+    <li><span class="when">2011 – 2012</span><span class="what"><b>Yardi Systems</b> <span>· Computer Programmer, property management software.</span></span></li>
+    <li><span class="when">2011</span><span class="what"><b>UC Santa Barbara</b> <span>· B.S. Computer Science</span></span></li>
   </ul>
+</section>
 
-  <h4>Scale</h4>
-  <div class="stats">
-    <div class="stat"><b>187k</b><span>lines of app and server code</span></div>
-    <div class="stat"><b>12,043</b><span>test cases</span></div>
-    <div class="stat"><b>1,203</b><span>merged PRs</span></div>
-    <div class="stat"><b>153</b><span>server functions</span></div>
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Contact</h2>
+    <form class="form" id="contact-form" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="full">What's this about?<textarea name="message" rows="5" required></textarea></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      <div class="full row"><button type="submit">Send</button><span class="status" role="status"></span></div>
+    </form>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/joshua-castaneda-33b7922a">LinkedIn</a></li>
+      <li><a href="https://github.com/omgoshjosh">GitHub</a></li>
+    </ul>
   </div>
-  <p class="note">94k lines in the Flutter app and 93k on the server, hand-written, excluding generated files. Counted Dec 10, 2026.</p>
-
-  <h4>Architecture</h4>
-  <div class="diagram"><pre class="mermaid">
-flowchart LR
-  A[Flutter mobile] -->|sign-in| U[Firebase Auth]
-  H[Firebase Hosting] -->|serves| W[Flutter web admin]
-  H -->|page routes| F[Cloud Functions]
-  W -->|sign-in| U
-  W -->|admin actions| F
-  A -->|booking and checkout| F
-  A -->|reads| D[(Firestore)]
-  A -->|uploads| B[Firebase Storage]
-  F <-->|data and events| D
-  F <-->|payments and webhooks| P[Stripe]
-  A -->|subscriptions| C[RevenueCat]
-  C -->|webhooks| F
-  F --> M[Push notifications]
-  F --> R[Email]
-  F --> S[Sentry]
-  </pre></div>
-  <p>The mobile app and web admin console sign in with Firebase Auth and read from Firestore under access rules. Booking, checkout and admin actions go through Cloud Functions, which also run on database events and schedules. Stripe Checkout and Connect handle class payments and teacher payouts; RevenueCat handles teacher subscriptions, with webhooks keeping server state in sync.</p>
-
-  <h4>Stack</h4>
-  <div class="chips"><span>Dart / Flutter</span><span>Swift</span><span>Kotlin</span><span>TypeScript</span><span>Node.js</span><span>Firebase</span><span>Firestore</span><span>Stripe Connect</span><span>RevenueCat</span><span>Sentry</span><span>GitHub Actions</span></div>
-
-  <h4>How it was built</h4>
-  <ul>
-    <li><b>An agent org chart.</b> A chief-of-staff agent turns my decisions into priorities for an engineering-lead agent, which assigns work to implementation agents through written handoffs. Each agent works in its own git worktree.</li>
-    <li><b>Quality gates.</b> Every change needs green CI and an independent review by a different model on the exact revision being merged. Payment and security changes get an extra review. Staging only advances to an approved main revision.</li>
-    <li><b>My part.</b> Launch scope, payment policy and release rules. Production deploys, live payments and store submissions stay with me.</li>
-  </ul>
-
-  <h4>Hard problems</h4>
-  <ol>
-    <li><b>Seat contention.</b> A Firestore transaction checks capacity and writes the booking, seat claim and counter together. A retry from the same student for the same slot returns the existing booking instead of a second seat.</li>
-    <li><b>Delayed charges.</b> For classes with a cancellation cutoff, the card is saved, authorized at the deadline and captured after class. Durable charge records and idempotent Stripe requests let workers retry without double-charging.</li>
-    <li><b>Account deletion.</b> Cleanup is checkpointed across Auth, Firestore, Storage and payment providers. A scheduled worker resumes interrupted deletions, while records needed for outstanding payments are kept.</li>
-  </ol>
-
-  <h4>At 10x scale</h4>
-  <p>Paginate class discovery over an indexed public schedule so growth doesn't crowd results out of fixed scan limits. Track the age of due charges and move charging to a rate-limited queue if scheduled batches fall behind. Load-test popular slots for contention on the shared seat counter before changing how seats are allocated.</p>
-
-  <p class="note">The repository is private. Happy to walk through the design in an interview.</p>
-</article>
-
-<article class="project" id="benjaminz">
-  <h3>Benjaminz</h3>
-  <p class="tagline">A single-user trading support system: it collects market news, labels it, watches prices and enforces risk limits in code on a real brokerage account.</p>
-
-  <ul class="status">
-    <li><span class="pill">Live</span>News and price watchers, a status page, and an execution server that sizes orders and enforces limits. Agents no longer place trades.</li>
-    <li><span class="pill">Testing</span>An autotrader for trades the owner approves by phone, tested against a simulated broker. Not yet released.</li>
-  </ul>
-
-  <h4>Scale</h4>
-  <div class="stats">
-    <div class="stat"><b>43.9k</b><span>lines of Python</span></div>
-    <div class="stat"><b>2,287</b><span>automated tests</span></div>
-    <div class="stat"><b>203</b><span>merged PRs since Aug 2026</span></div>
-    <div class="stat"><b>15</b><span>long-running processes</span></div>
-  </div>
-  <p class="note">Plus 24.6k lines of tests, 12 packages and 92 scripts. Counted from main on Dec 10, 2026.</p>
-
-  <h4>Architecture</h4>
-  <div class="diagram"><pre class="mermaid">
-flowchart LR
-  F[SEC filings, newswires, news sites] --> P[Pollers]
-  P --> L[Labelers]
-  L <--> J[LLM API]
-  M[Market data] --> W[Price watchers]
-  L --> A[(Append-only logs and JSON)]
-  W --> A
-  A --> D[Status page]
-  A --> G[Desk agent]
-  G -. assessments .-> A
-  E[Execution server: limits, exits] <--> B[Brokerage API]
-  E --> A
-  </pre></div>
-  <p>Pollers collect headlines, labelers decide whether each one is new and relevant, and watchers add price alerts for an agent to assess. A separate execution server sizes and limits orders, then tracks fills and exits. Everything runs on one Mac mini; the status page sits on a private network.</p>
-
-  <h4>Stack</h4>
-  <div class="chips"><span>Python 3.11</span><span>Pydantic</span><span>pytest</span><span>Ruff</span><span>strict mypy</span><span>GitHub Actions</span><span>Tailscale</span><span>SQLite</span><span>WebAuthn passkeys</span></div>
-
-  <h4>How it was built</h4>
-  <ul>
-    <li><b>Agent roles.</b> Separate long-running sessions: Desk watches and assesses, Research tests ideas and builds tools, Macro tracks events, and Algo works on order code. They hand off through messages, pull requests and files.</li>
-    <li><b>Quality gates.</b> Every change must pass CI. Studies write down their pass rule before seeing results. Order code also needs review from the Desk agent.</li>
-    <li><b>My part.</b> Goals, risk limits, what may go live, and which features to stop. Agents did most design drafts, code, tests, reviews and routine merges.</li>
-  </ul>
-
-  <h4>Hard problems</h4>
-  <ol>
-    <li><b>Unknown order results.</b> A lost reply doesn't mean a failed order. Each order carries a unique ID; the server reconciles against the broker's records and blocks that symbol until it's sure.</li>
-    <li><b>Selling the same shares twice.</b> Agent review caught that a filled but not-yet-visible sale could be repeated. The fix resends the same order ID and never sells more than the last confirmed position.</li>
-    <li><b>Keeping approval human.</b> Agents share the owner's computer, so a click doesn't prove consent. The approval design requires a passkey signature over every order field, from a separate account or machine.</li>
-  </ol>
-
-  <h4>Safety</h4>
-  <p>A halt file blocks new entries while exits keep running. Limits cap risk per trade, total open risk, and daily and weekly losses. Keys live only in environment variables.</p>
-
-  <h4>At 10x scale</h4>
-  <p>Replace shared files with a database and an event queue, run execution on its own host away from the agents, add outside monitoring so a dead machine gets noticed, and version every service's releases.</p>
-
-  <p class="note">The repository is private. Happy to walk through the design in an interview.</p>
-</article>
-
-
-
-<footer>© 2026 Josh Castaneda</footer>
-</main>
-<script type="module">
-import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
-const dark = matchMedia("(prefers-color-scheme: dark)").matches;
-mermaid.initialize({ startOnLoad: true, theme: dark ? "dark" : "neutral", securityLevel: "strict" });
+</section>
+<script>
+// Set this to the contact server's URL. It receives JSON: {name, email, message}.
+const FORM_ENDPOINT = "https://formspree.io/f/meakklpb";
+const f = document.getElementById("contact-form"), st = f.querySelector(".status");
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(f));
+  if (!d.name.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || !d.message.trim()) { st.textContent = "Please fill in all three fields."; return; }
+  if (!FORM_ENDPOINT) { st.textContent = "The form isn't connected yet. Please reach out on LinkedIn."; return; }
+  st.textContent = "Sending…"; f.querySelector("button").disabled = true;
+  try {
+    const r = await fetch(FORM_ENDPOINT, {method: "POST", headers: {"Content-Type": "application/json", "Accept": "application/json"}, body: JSON.stringify({name: d.name, email: d.email, message: d.message, _gotcha: d._gotcha, _subject: "Portfolio message from " + d.name})});
+    if (!r.ok) throw 0;
+    f.reset(); st.textContent = "Thanks. I'll get back to you.";
+  } catch { st.textContent = "That didn't go through. Please try LinkedIn instead."; }
+  f.querySelector("button").disabled = false;
+});
 </script>
+
+</main>
+
+<footer><div class="wrap">© 2026 Josh Castañeda</div></footer>
 </body>
 </html>
